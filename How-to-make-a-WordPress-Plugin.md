@@ -1,6 +1,6 @@
 A plugin is made in PHP. Begin with a comment formatted along these lines:
 
-/*
+```
 Plugin Name: SEO II Exercise
 Plugin URI:  https://github.com/asathoor/SEO-II-exercise
 Description: SEO enhancements to the theader
@@ -11,7 +11,7 @@ License:     GPL2
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: petj-seo-ii
 Domain Path: /languages
-*/
+```
 
 The functions can use a _hook_, like wp_head:
 
