@@ -34,3 +34,8 @@ for example in your plugin:
 in the file and position where you want to use the function you'll have to add a do_action:
 
 do_action( 'name_of_action' )
+
+Read more here:
+
+* [do_action](https://developer.wordpress.org/reference/functions/do_action/)
+* [add_action](https://developer.wordpress.org/reference/functions/add_action/)
