@@ -2,13 +2,13 @@
 
 This is a wiki. 
 
-`<?php 
-$vintage[] = "Watch";
-$vintage[] = "Jacket";
+`<?php `
+`$vintage[] = "Watch";`
+`$vintage[] = "Jacket";`
 
-echo $vintage[1];
+`echo $vintage[1];`
 
-foreach($vintage as $thingy){
-  echo $thingy;
-}
-?>`
+`foreach($vintage as $thingy){`
+  `echo $thingy;`
+`}`
+`?>`
